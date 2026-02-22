@@ -111,7 +111,7 @@
     "@vercel/fs-detectors": "workspace:*",
     "@vercel/routing-utils": "workspace:*",
     "@vitest/expect": "2.1.3",
-    "ajv": "6.12.3",
+    "ajv": "6.14.0",
     "alpha-sort": "2.0.1",
     "ansi-escapes": "4.3.2",
     "ansi-regex": "5.0.1",
