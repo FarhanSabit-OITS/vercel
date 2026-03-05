@@ -72,7 +72,7 @@
     "@sentry/node": "7.120.1",
     "@sindresorhus/slugify": "0.11.0",
     "@swc/core": "1.2.218",
-    "@tootallnate/once": "1.1.2",
+    "@tootallnate/once": "3.0.1",
     "@types/async-retry": "1.2.1",
     "@types/bytes": "3.0.0",
     "@types/chance": "1.1.3",
